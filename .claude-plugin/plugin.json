@@ -1,0 +1,10 @@
+{
+  "name": "pulse-skills",
+  "version": "1.0.0",
+  "description": "Inoffizielle Claude-Skills für die PULSE Team-Software (portal.pulse-team.de): Personal, Verträge, Zeitkonten, Dienstplanung (PEP+), Aufgaben (Tasks+), Kommunikation, Smart Booking und Migration aus Apocollect.",
+  "author": {
+    "name": "Maximilian Walter"
+  },
+  "license": "MIT",
+  "keywords": ["pulse", "apotheke", "dienstplan", "zeiterfassung", "personal", "pep", "tasks", "apocollect"]
+}

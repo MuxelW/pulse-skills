@@ -1,0 +1,12 @@
+# Nie Arbeitsdaten mit Personenbezug einchecken
+/arbeitsbereich/
+**/03_Arbeitsstand/*
+!**/03_Arbeitsstand/README.md
+**/04_Rohdaten/*
+!**/04_Rohdaten/README.md
+*.csv
+*.xlsx
+*.ics
+dist/
+.DS_Store
+Thumbs.db

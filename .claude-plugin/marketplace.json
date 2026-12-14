@@ -1,0 +1,14 @@
+{
+  "name": "pulse-skills",
+  "owner": {
+    "name": "Maximilian Walter"
+  },
+  "plugins": [
+    {
+      "name": "pulse-skills",
+      "source": "./",
+      "description": "Claude-Skills für die PULSE Team-Software in Apotheken (inoffiziell).",
+      "version": "1.0.0"
+    }
+  ]
+}
